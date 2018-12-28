@@ -1,0 +1,1 @@
+Chương trình mô tả các chức năng cơ bản của 1 máy atm như đăng nhập, rút tiền, chuyển khoản,.. được  viết bằng ngôn ngữ C# nhằm giúp các tân sinh viên có thể tham khảo về việc thực hiện bài tập lớn môn lập trình hướng đối tượng C#. Sử dụng Win form
